@@ -6,7 +6,7 @@ namespace test
     {
         static void Main(string[] args)
         {
-            int Add(int a, int b)
+            static int Add(int a, int b)
             {
                 return a + b;
             }
