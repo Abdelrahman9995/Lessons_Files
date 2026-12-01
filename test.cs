@@ -14,6 +14,6 @@ namespace test
             Console.WriteLine($"Hello {fname}");
         }
 
-        
+        static int Add()
     }
 }
