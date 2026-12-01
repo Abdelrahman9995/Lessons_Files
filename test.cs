@@ -6,7 +6,7 @@ namespace test
     {
         static void Main(string[] args)
         {
-            int Add()
+            int Add(int a)
             Print("Abdo");
         }
         
