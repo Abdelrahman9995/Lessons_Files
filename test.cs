@@ -8,7 +8,7 @@ namespace test
         {
             int test()
             {
-                Console.WriteLine()
+                Console.WriteLine("Test")
             }
         }
     }
