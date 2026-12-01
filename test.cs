@@ -6,10 +6,6 @@ namespace test
     {
         static void Main(string[] args)
         {
-            int test2()
-            {
-                Console.WriteLine("Test");
-            }
             
         }
     }
