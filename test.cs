@@ -7,7 +7,7 @@ namespace test
         static void Main(string[] args)
         {
             int sum = Add(5,5);
-            Console.WriteLine(sum)
+            Console.WriteLine(sum);
         }
         
         static void Print(string fname)
