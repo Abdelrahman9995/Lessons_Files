@@ -10,5 +10,8 @@ namespace test
         }
         
         static void Print()
+        {
+            Console
+        }
     }
 }
