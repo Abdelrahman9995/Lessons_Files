@@ -4,6 +4,6 @@ namespace test
 {
     class test1
     {
-        static 
+        static void Main(string[])
     }
 }
