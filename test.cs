@@ -9,6 +9,6 @@ namespace test
             
         }
         
-        static void Print
+        static void Print()
     }
 }
