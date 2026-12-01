@@ -6,7 +6,7 @@ namespace test
     {
         static void Main(string[] args)
         {
-            Print();
+            Print("Abdo");
         }
         
         static void Print(string fname)
