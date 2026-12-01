@@ -12,7 +12,6 @@ namespace test
         static void Print()
         {
             Console.WriteLine("Test");
-            Print();
         }
     }
 }
