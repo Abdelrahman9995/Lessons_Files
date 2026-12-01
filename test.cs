@@ -11,7 +11,7 @@ namespace test
         
         static void Print(string fname)
         {
-            Console.WriteLine($"Hello");
+            Console.WriteLine($"Hello {}");
         }
     }
 }
