@@ -6,7 +6,7 @@ namespace test
     {
         static void Main(string[] args)
         {
-            sint test()
+            int test()
             {
                 Console.WriteLine("Test");
             }
