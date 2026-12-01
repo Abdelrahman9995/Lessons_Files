@@ -7,6 +7,9 @@ namespace test
         static void Main(string[] args)
         {
             int Add(int a, int b)
+            {
+                return
+            }
             Print("Abdo");
         }
         
