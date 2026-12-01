@@ -9,7 +9,7 @@ namespace test
             Print();
         }
         
-        static void Print(string )
+        static void Print(string fname)
         {
             Console.WriteLine("Test");
         }
