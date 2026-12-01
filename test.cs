@@ -8,7 +8,7 @@ namespace test
         {
             int Add(int a, int b)
             {
-                return
+                return a + b;
             }
             Print("Abdo");
         }
