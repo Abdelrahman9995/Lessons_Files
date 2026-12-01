@@ -10,7 +10,7 @@ namespace test
             {
                 Console.WriteLine("Test");
             }
-            test();
+            
         }
     }
 }
