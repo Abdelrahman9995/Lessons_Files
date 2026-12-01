@@ -15,5 +15,8 @@ namespace test
         }
 
         static int Add(int x, int y)
+        {
+            return
+        }
     }
 }
