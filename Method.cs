@@ -2,7 +2,7 @@ using System;
 
 namespace Method
 {
-    class test1
+    class 
     {
         static void Main(string[] args)
         {
