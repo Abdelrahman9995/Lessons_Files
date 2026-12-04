@@ -13,7 +13,7 @@ namespace pyramid_loop
                 {
                     Console.Write(" ");
                 }
-                for(int st = 0; st >= st_add; st++)
+                for(int st = 0; st >= st_add; st--)
                 {
                     Console.Write("*");
                     st_add += 2;
