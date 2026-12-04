@@ -8,14 +8,14 @@ namespace pyramid_loop
         {
             for(int row = 1; row <= 6; row++)
             {
-                for (int col = 10; col >= row; col--)
-                {
-                    Console.Write("*");
-                }
-                
+                int sp = 1;
                 for(int sp = 1; sp <= row; sp++)
                 {
                     Console.Write(" ");   
+                }
+                for (int st = 10; st >= sp; st--)
+                {
+                    Console.Write("*");
                 }
                 Console.Write("\n");
             }
