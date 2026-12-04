@@ -12,7 +12,7 @@ namespace pyramid_loop
                 {
                     Console.Write(" ");   
                 }
-                for (int col = 1; col <= sp; col++)
+                for (int col = 1; col <= 5; col++)
                 {
                     Console.Write("*");
                 }
