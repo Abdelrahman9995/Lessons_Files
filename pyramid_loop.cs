@@ -6,13 +6,13 @@ namespace pyramid_loop
     {
         static void Main(string[] args)
         {
-            for(int row = 1; row <= 5; row++)
+            for(int row = 1; row <= 6; row++)
             {
                 for(int sp = 1; sp <= row; sp++)
                 {
                     Console.Write(" ");   
                 }
-                for (int col = 5; col >= 1; col--)
+                for (int col = 10; col >= 1; col--)
                 {
                     Console.Write("*");
                 }
