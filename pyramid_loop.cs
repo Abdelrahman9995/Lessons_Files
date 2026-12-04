@@ -8,7 +8,7 @@ namespace pyramid_loop
         {
             for(int row = 1; row <= 6; row++)
             {
-                for(int sp = 4; sp >= row; sp--)
+                for(int sp = 5; sp >= row; sp--)
                 {
                     Console.Write(" ");
                 }
