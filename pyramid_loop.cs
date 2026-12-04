@@ -6,9 +6,9 @@ namespace pyramid_loop
     {
         static void Main(string[] args)
         {
+            int str = 1;
             for(int row = 1; row <= 6; row++)
             {
-                int str = 1;
                 for(int sp = 1; sp <= row; sp++)
                 {
                     Console.Write(" ");   
