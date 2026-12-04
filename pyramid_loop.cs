@@ -16,7 +16,7 @@ namespace pyramid_loop
                 {
                     Console.Write("*");
                 }
-                Console.WriteLine();
+                Console.Write("\n");
             }
         }
     }
