@@ -4,7 +4,7 @@ namespace OptionalPara
 {
     static void Main(string[] args)
     {
-        DisplayStats();
+        DisplayS
     }
 
     public static void DisplayStats(int score = 0, int play = 0)
