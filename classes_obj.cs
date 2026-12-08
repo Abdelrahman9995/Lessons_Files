@@ -55,7 +55,7 @@ namespace CreateClass
                 Console.WriteLine("Constructor is Called");
             }
 
-            public Person(string FirstName, string LastName)
+            public Person(string 2FirstName, string LastName)
             {
                 firstName = Firstname;
                 lastName = Lastname;
