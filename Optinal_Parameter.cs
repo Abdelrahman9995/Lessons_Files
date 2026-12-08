@@ -2,6 +2,8 @@ using System;
 
 namespace OptionalPara
 {
+    class Program
+    {
     static void Main(string[] args)
     {
         DisplayStats();
