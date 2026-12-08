@@ -13,5 +13,6 @@ namespace OptionalPara
     {
         Console.WriteLine(score);
         Console.WriteLine(play);
+    }
     
 }
