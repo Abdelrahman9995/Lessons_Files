@@ -7,7 +7,7 @@ namespace OverloadedMethod
         static void Main(string[] args)
         {
             Console.Write("What is Your Name: ");
-            string guestname = Console.ReadLine();
+            guestname = Console.ReadLine();
             
             if(guestname == string.empty)
             {
