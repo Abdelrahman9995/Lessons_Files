@@ -57,7 +57,7 @@ namespace CreateClass
 
             public Person(string FFirstName, string LLastName)
             {
-                FirstName = FFirstName;
+                firstName = FFirstName;
                 lastName = LLastName;
             }
         }
