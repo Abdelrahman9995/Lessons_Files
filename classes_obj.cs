@@ -13,7 +13,7 @@ namespace CreateClass
 
             Console.WriteLine(personone.FirstName);
             Console.WriteLine(personone.LastName);
-            Console.WriteLine(personone.Add)
+            Console.WriteLine(personone.Add);
         }
 
         class Person
