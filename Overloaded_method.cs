@@ -6,7 +6,7 @@ namespace OverloadedMethod
     {
         static void Main(string[] args)
         {
-            
+            Console.Write
         }
 
         public static void WelcomeGuest()
