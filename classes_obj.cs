@@ -11,7 +11,7 @@ namespace CreateClass
             personone.LastName = "Mohamed";
 
             Console.WriteLine(personone.FirstName);
-            Console.WriteLine(personone.LastName)
+            Console.WriteLine(personone.LastName);
         }
 
         class Person
