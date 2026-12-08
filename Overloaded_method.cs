@@ -9,7 +9,7 @@ namespace OverloadedMethod
             Console.Write("What is Your Name: ");
             string guestname = Console.ReadLine();
             
-            if(guestname == string.em)
+            if(guestname == string.empty)
             {
                 WelcomeGuest();
             }
