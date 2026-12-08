@@ -8,5 +8,7 @@ namespace OverloadedMethod
         {
             
         }
+
+        public static void WelcomeGuest()
     }
 }
