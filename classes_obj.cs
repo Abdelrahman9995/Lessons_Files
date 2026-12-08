@@ -24,7 +24,7 @@ namespace CreateClass
 
             public string LastName
             {
-                get { return las}
+                get { return lastname}
             }
         }
     }
