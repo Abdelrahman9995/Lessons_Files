@@ -20,7 +20,9 @@ namespace CreateClass
             string firstname;
             string lastname;
 
+
             //Properties
+            
             public string FirstName
             {
                 get { return firstname; }
