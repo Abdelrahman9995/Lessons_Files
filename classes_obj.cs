@@ -47,7 +47,7 @@ namespace CreateClass
             //Constructor
             public Person
             {
-                
+                Console.WriteLine("Construc")
             }
         }
     }
