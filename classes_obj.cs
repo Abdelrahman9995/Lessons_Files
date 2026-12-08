@@ -39,7 +39,7 @@ namespace CreateClass
 
             //Method
 
-            public int Add(int x, in)
+            public int Add(int x, int y)
         }
     }
 }
