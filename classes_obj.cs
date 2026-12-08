@@ -18,6 +18,7 @@ namespace CreateClass
             //properties
             public string FirstName
             {
+                get { return firstname;}
                 
             }
         }
