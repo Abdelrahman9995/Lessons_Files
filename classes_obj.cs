@@ -16,6 +16,7 @@ namespace CreateClass
             string lastname;
 
             //properties
+            
         }
     }
 }
