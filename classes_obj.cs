@@ -11,7 +11,7 @@ namespace CreateClass
 
         class Person
         {
-            //Vari
+            //Variable
             string firstname;
             string lastname;
         }
