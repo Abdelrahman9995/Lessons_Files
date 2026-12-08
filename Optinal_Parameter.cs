@@ -12,7 +12,7 @@ namespace OptionalPara
         public static void DisplayStats(int score = 0, int play = 0)
         {
             Console.WriteLine(score);
-        Console.WriteLine(play);
+            Console.WriteLine(play);
         }
     }
 
