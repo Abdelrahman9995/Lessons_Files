@@ -21,6 +21,11 @@ namespace CreateClass
                 get { return firstname;}
                 set { firstname = value;}
             }
+
+            public string LastName
+            {
+                get
+            }
         }
     }
 }
