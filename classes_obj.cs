@@ -14,7 +14,7 @@ namespace CreateClass
             Console.WriteLine(personone.FirstName);
             Console.WriteLine(personone.LastName);
 
-            Person persontwo
+            Person persontwo = new Person()
         }
 
         class Person
