@@ -6,6 +6,7 @@ namespace OverloadedMethod
     {
         static void Main(string[] args)
         {
+            string guestname = "";
             Console.Write("What is Your Name: ");
             guestname = Console.ReadLine();
             
