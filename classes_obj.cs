@@ -8,7 +8,7 @@ namespace CreateClass
         {
             Person personone = new Person();
             personone.FirstName = "Ahmed";
-            personone.LastName = 
+            personone.LastName = ""
         }
 
         class Person
