@@ -10,7 +10,9 @@ namespace OverloadedMethod
             string guestname = Console.ReadLine();
             
             if(guestname == string.empty)
-            
+            {
+                
+            }
 
         }
 
