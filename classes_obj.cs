@@ -49,6 +49,11 @@ namespace CreateClass
             {
                 Console.WriteLine("Constructor is Called");
             }
+
+            public Person()
+            {
+                Console.WriteLine("Constructor is Called");
+            }
         }
     }
 }
