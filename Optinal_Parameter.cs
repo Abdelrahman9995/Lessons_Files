@@ -4,6 +4,7 @@ namespace OptionalPara
 {
     static void Main(string[] args)
     {
-        DisplayStats()
+        DisplayStats();
     }
+    
 }
