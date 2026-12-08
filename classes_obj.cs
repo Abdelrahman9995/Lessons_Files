@@ -16,13 +16,15 @@ namespace CreateClass
 
         class Person
         {
+
             //Variable
+            
             string firstname;
             string lastname;
 
 
             //Properties
-            
+
             public string FirstName
             {
                 get { return firstname; }
