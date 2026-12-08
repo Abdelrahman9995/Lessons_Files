@@ -19,7 +19,7 @@ namespace CreateClass
             public string FirstName
             {
                 get { return firstname;}
-                set {}
+                set { }
             }
         }
     }
