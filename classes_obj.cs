@@ -7,7 +7,8 @@ namespace CreateClass
         static void Main(string[] args)
         {
             Person personone = new Person();
-            personone.First
+            personone.FirstName = "Ahmed";
+            
         }
 
         class Person
