@@ -7,5 +7,5 @@ namespace OptionalPara
         DisplayStats();
     }
 
-    public static void Display
+    public static void DisplayStats
 }
