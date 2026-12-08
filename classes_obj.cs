@@ -45,7 +45,10 @@ namespace CreateClass
             }
 
             //Constructor
-            public 
+            public Person
+            {
+                
+            }
         }
     }
 }
