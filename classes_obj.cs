@@ -10,5 +10,10 @@ namespace CreateClass
         }
 
         class Person
+        {
+            
+            string firstname;
+            string lastname;
+        }
     }
 }
