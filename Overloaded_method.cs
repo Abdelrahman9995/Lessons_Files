@@ -15,7 +15,7 @@ namespace OverloadedMethod
             }
             else
             {
-                WelcomeGuest()
+                WelcomeGuest(guestname)
             }
 
         }
