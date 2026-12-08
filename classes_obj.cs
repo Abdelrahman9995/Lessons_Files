@@ -44,7 +44,7 @@ namespace CreateClass
                 Console.WriteLine($"The Sum Num is {x + y}");
             }
 
-            //Const
+            //Constructor
         }
     }
 }
