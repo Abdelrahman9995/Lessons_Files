@@ -9,6 +9,7 @@ namespace CreateClass
             Person personone = new Person();
             personone.FirstName = "Ahmed";
             personone.LastName = "Mohamed";
+            person
 
             Console.WriteLine(personone.FirstName);
             Console.WriteLine(personone.LastName);
