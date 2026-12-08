@@ -8,5 +8,7 @@ namespace CreateClass
         {
             
         }
+
+        class Person
     }
 }
