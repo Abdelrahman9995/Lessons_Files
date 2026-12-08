@@ -4,6 +4,9 @@ namespace CreateClass
 {
     class Program
     {
-        static 
+        static void Main(string[] args)
+        {
+            
+        }
     }
 }
