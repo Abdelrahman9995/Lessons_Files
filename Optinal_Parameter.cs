@@ -7,5 +7,5 @@ namespace OptionalPara
         DisplayStats();
     }
 
-    public static void DisplayStats(int score = 0, int play)
+    public static void DisplayStats(int score = 0, int play = )
 }
