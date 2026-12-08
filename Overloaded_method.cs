@@ -11,7 +11,7 @@ namespace OverloadedMethod
             
             if(guestname == string.empty)
             {
-                Welcome
+                WelcomeGuest()
             }
 
         }
