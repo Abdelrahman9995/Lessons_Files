@@ -9,12 +9,15 @@ namespace OverloadedMethod
             Console.Write("What is Your Name: ");
             string guestname = Console.ReadLine();
             WelcomeGuest(guestname);
-            
+
         }
 
         public static void WelcomeGuest(string name)
         {
             Console.WriteLine($"Welcome {name} To Terminal");
         }
+
+        public static void WelcomeGuest()
+        
     }
 }
