@@ -10,7 +10,7 @@ namespace OverloadedMethod
             string guestname = Console.ReadLine();
         }
 
-        public static void WelcomeGuest()
+        public static void WelcomeGuest(string name)
         {
             
         }
