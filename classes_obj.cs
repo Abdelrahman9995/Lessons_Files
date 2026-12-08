@@ -18,8 +18,8 @@ namespace CreateClass
             //properties
             public string FirstName
             {
-                get { return firstname;}
-                set { firstname = value;}
+                get { return firstname; }
+                set { firstname = value; }
             }
 
             public string LastName
