@@ -6,7 +6,7 @@ namespace CreateClass
     {
         static void Main(string[] args)
         {
-            
+            Person personone
         }
 
         class Person
