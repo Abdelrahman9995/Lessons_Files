@@ -45,7 +45,7 @@ namespace CreateClass
             }
 
             //Constructor
-            
+            public 
         }
     }
 }
