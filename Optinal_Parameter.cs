@@ -2,5 +2,5 @@ using System;
 
 namespace OptionalPara
 {
-    static
+    static void Main()
 }
