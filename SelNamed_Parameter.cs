@@ -6,7 +6,7 @@ namespace SelPara
     {
         static void Main(string[] args)
         {
-            DisplayStats();
+            DisplayStats(play: 1,);
         }
 
         public static void DisplayStats(int score = 0, int play = 0)
