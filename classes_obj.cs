@@ -18,7 +18,7 @@ namespace CreateClass
         {
 
             //Variable
-            
+
             string firstname;
             string lastname;
 
@@ -36,6 +36,8 @@ namespace CreateClass
                 get { return lastname; }
                 set { lastname = value; }
             }
+
+            //Method
         }
     }
 }
