@@ -52,7 +52,7 @@ namespace CreateClass
 
             public Person(string FirstName, string LastName)
             {
-                Console.WriteLine("Constructor is Called");
+                First
             }
         }
     }
