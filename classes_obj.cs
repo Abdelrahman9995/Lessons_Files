@@ -1,3 +1,9 @@
 using System;
 
-namespace 
+namespace CreateClass
+{
+    class Program
+    {
+        static 
+    }
+}
