@@ -42,7 +42,6 @@ namespace CreateClass
             //Method
             public void Add(int x, int y)
             {
-                return x + y;
             }
         }
     }
