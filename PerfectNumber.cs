@@ -20,11 +20,11 @@ namespace perfect
                     {
                         sum += i;
                     }
+                }
 
-                    if(sum == n && n > 0)
-                    {
-                        Console.WriteLine($"{n} is a Perfect Number");
-                    }
+                if(sum == n && n > 0)
+                {
+                    Console.WriteLine($"{n} is a Perfect Number");
                 }
             }
         }
