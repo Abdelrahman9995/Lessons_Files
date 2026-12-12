@@ -26,6 +26,10 @@ namespace perfect
                 {
                     Console.WriteLine($"{n} is a Perfect Number");
                 }
+                else
+                {
+                    Console.WriteLine($"{n} is not a Perfect Number");
+                }
             }
         }
     }
