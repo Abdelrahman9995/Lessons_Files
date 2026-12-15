@@ -4,23 +4,14 @@ namespace Test
 {
     static void Main(string[] args)
     {
-        int days = int.Parse(Console.ReadLine());
-        int months = int.Parse(Console.ReadLine());
-        int years = 2000 + int.Parse(Console.ReadLine());
-
-        int daysinmonths = {31,28,31,30,31,30,31,31,30,31,30,31};
-
-        if( years % 4 == 0 && years % 100 != 0)
+        int sum = 0
+        for(int k = 1; k <= 5; k++)
         {
-            daysinmonths[i] = 29;
+            for(int n = 1; n <= 4; n++)
+            {
+                sum += k * n;
+            }    
         }
-
-        int julainday = days;
-        for(int i = 1; i < months - 1; i++)
-        {
-            julainday += dayinmonths[i];
-        }
-
-        Console.Write($"Your Julain is {julainday}");
+        Console.WriteLine($"The sum of the series is: {sum}");
     }
 }
