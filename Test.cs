@@ -7,7 +7,12 @@ namespace Test
         static void Main(string[] args)
         {
             int rows = 8;
-            for(int i = rows; i >= 1; i--)
+            for(int i = 1; i <= rows; i++)
+            {
+                Line(rows - i, 2 * i - 1);
+                Console.WriteLine();
+            }
+            for(int i = rows -1; i >= 1; i--)
             {
                 Line(rows - i, 2 * i - 1);
                 Console.WriteLine();
