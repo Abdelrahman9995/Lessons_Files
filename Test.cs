@@ -6,7 +6,7 @@ namespace Test
     {
         static void Main(string[] args)
         {
-            int rows = 8
+            int rows = 8;
             for(int i = 1; i <= rows; i++)
             {
                 Line(rows - i, 2 * i - 1);
