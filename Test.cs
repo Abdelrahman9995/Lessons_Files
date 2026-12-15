@@ -4,7 +4,7 @@ namespace Test
 {
     static void Main(string[] args)
     {
-        int sum = 0
+        int sum = 0;
         for(int k = 1; k <= 5; k++)
         {
             for(int n = 1; n <= 4; n++)
