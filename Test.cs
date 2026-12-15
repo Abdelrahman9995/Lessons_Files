@@ -6,15 +6,13 @@ namespace Test
     {
         static void Main(string[] args)
         {
-            int sum = 0;
-            for(int k = 1; k <= 5; k++)
+            for(int i = 1; i <= 10; i++)
             {
-                for(int n = 1; n <= 4; n++)
+                for(int j = 1; j <= 10; j++)
                 {
-                    sum += k * n;
-                }    
+                    Console.WriteLine($"{i} x {j} = { i * j}");
+                }
             }
-            Console.WriteLine($"The sum of the series is: {sum}");
         }
         
     }
