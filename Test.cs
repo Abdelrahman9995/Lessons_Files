@@ -6,17 +6,18 @@ namespace Test
     {
         static void Main(string[] args)
         {
-            int count = int.Parse(Console.ReadLine());
-            int a = 0;
-            int b = 1;
-
-            for(int i = 1; i <= count; i++)
+            int rows = 8
+            for(int i = 1; i <= rows; i++)
             {
-                Console.Write(a + " ");
-                int next = a + b;
-                a = b;
-                b = next;
-            }   
+                Line(rows - i, 2 * i - 1);
+                Console.WriteLine();
+            }
+        }
+
+        static void Line(int space, int stars)
+        {
+            for(int sp = 0; sp < space; sp++) Console.Write(" ");
+            for(int st = 0; st < stars; st++) Console.Write("*");
         }
     }
 }
