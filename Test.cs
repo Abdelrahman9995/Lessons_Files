@@ -6,14 +6,17 @@ namespace Test
     {
         static void Main(string[] args)
         {
-            for(int i = 1; i <= 10; i++)
+            int count = int.Parse(Console.ReadLine());
+            int a = 0;
+            int b = 1;
+
+            for(int i = 1; i <= count; i++)
             {
-                for(int j = 1; j <= 10; j++)
-                {
-                    Console.WriteLine($"{i} x {j} = { i * j}");
-                }
-            }
+                Console.Write(a + " ");
+                int next = a + b;
+                a = b;
+                b = next;
+            }   
         }
-        
     }
 }
