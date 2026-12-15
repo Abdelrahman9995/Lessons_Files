@@ -2,16 +2,20 @@ using System;
 
 namespace Test
 {
-    static void Main(string[] args)
+    class Program
     {
-        int sum = 0;
-        for(int k = 1; k <= 5; k++)
+        static void Main(string[] args)
         {
-            for(int n = 1; n <= 4; n++)
+            int sum = 0;
+            for(int k = 1; k <= 5; k++)
             {
-                sum += k * n;
-            }    
+                for(int n = 1; n <= 4; n++)
+                {
+                    sum += k * n;
+                }    
+            }
+            Console.WriteLine($"The sum of the series is: {sum}");
         }
-        Console.WriteLine($"The sum of the series is: {sum}");
+        
     }
 }
